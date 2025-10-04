@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abuday Classic Leather</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Abuday Classic Leather</h1>
+    <p>Elegant Premium Leather Jackets</p>
+  </header>
+  <main>
+    <section class="products">
+      <h2>Our Collection</h2>
+      <div class="product">
+        <img src="assets/jacket-placeholder.jpg" alt="Leather Jacket">
+        <h3>Classic Rider Jacket</h3>
+        <p class="price"><del>₹6,999</del> <strong>₹5,999</strong></p>
+        <p>Select color: Black | Brown | Tan | Burgundy | White</p>
+        <button onclick="buyNow('Classic Rider Jacket')">Buy Now</button>
+      </div>
+      <div class="product">
+        <img src="assets/jacket-placeholder.jpg" alt="Leather Jacket">
+        <h3>Urban Moto Jacket</h3>
+        <p class="price"><del>₹6,999</del> <strong>₹5,999</strong></p>
+        <p>Select color: Black | Brown | Tan | Burgundy | White</p>
+        <button onclick="buyNow('Urban Moto Jacket')">Buy Now</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Abuday Classic Leather</p>
+  </footer>
+  <script>
+    function buyNow(productName) {
+      let url = "https://wa.me/919945297611?text=I want to buy " + encodeURIComponent(productName) + " from Abuday Classic Leather.";
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
